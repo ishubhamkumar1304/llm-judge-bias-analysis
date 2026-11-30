@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "metrics": [
+    [
+      "Position inconsistency",
+      "25.0%"
+    ],
+    [
+      "Original human agreement",
+      "75.0%"
+    ],
+    [
+      "Corrected human agreement",
+      "100.0%"
+    ],
+    [
+      "Corrected Cohen kappa",
+      1.0
+    ]
+  ],
+  "errors": [],
+  "tables": [
+    "  human original swapped corrected\n0     A        A       B         A\n1     B        A       A         B\n2   Tie      Tie     Tie       Tie\n3     B        B       A         B"
+  ]
+}
